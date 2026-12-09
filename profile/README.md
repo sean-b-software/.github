@@ -1,35 +1,26 @@
+ &lt;p align="center"&gt;
+  &lt;img src="images/sean-b-software-banner.webp" alt="Sean B Software - Building a Better Future Today" width="100%" /&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <img
-    src="images/sean-b-software-banner.webp"
-    alt="Sean B Software - Building a Better Future Today"
-    width="100%"
-  />
-</p>
+&lt;p align="center"&gt;
+  &lt;img src="images/sean-b-software-logo.webp" alt="Sean B Software Logo" width="220" /&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <img
-    src="images/sean-b-software-logo.webp"
-    alt="Sean B Software Logo"
-    width="220"
-  />
-</p>
+&lt;h1 align="center"&gt;SEAN B SOFTWARE&lt;/h1&gt;
 
-<h1 align="center">SEAN B SOFTWARE</h1>
+&lt;p align="center"&gt;
+  &lt;strong&gt;BUILDING A BETTER FUTURE TODAY.&lt;/strong&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <strong>BUILDING A BETTER FUTURE TODAY.</strong>
-</p>
-
-<p align="center">
+&lt;p align="center"&gt;
   Software Development • Web Applications • E-commerce • Business Automation
-</p>
+&lt;/p&gt;
 
-<p align="center">
-  <a href="https://seanbsolutions.com">Website</a> •
-  <a href="https://github.com/sean-b-software">GitHub Organization</a> •
-  <a href="mailto:seanbsolutions01@gmail.com">Contact Us</a>
-</p>
+&lt;p align="center"&gt;
+  &lt;a href="https://seanbsolutions.com"&gt;Website&lt;/a&gt; •
+  &lt;a href="https://github.com/sean-b-software"&gt;GitHub Organization&lt;/a&gt; •
+  &lt;a href="mailto:seanbsolutions01@gmail.com"&gt;Contact Us&lt;/a&gt;
+&lt;/p&gt;
 
 ---
 
@@ -49,7 +40,7 @@ Our focus is on building dependable, scalable and practical digital solutions th
 | E-commerce Solutions | Online stores, digital marketplaces and shopping platforms |
 | Business Software | Management systems, invoicing and business automation |
 | Software Engineering | Custom applications and backend systems |
-| APIs & Integrations | REST APIs and connected digital services |
+| APIs & Integrations | REST APIs and third-party integrations |
 | Open Source | Community-driven software and developer tools |
 | Website Services | Website development, transfers, hosting and maintenance |
 | Software Maintenance | Updates, technical support and security improvements |
@@ -97,22 +88,22 @@ Explore our repositories on [GitHub](https://github.com/sean-b-software).
 
 | Contact | Details |
 |---|---|
-| Website | https://seanbsolutions.com |
-| GitHub | https://github.com/sean-b-software |
+| Website | [seanbsolutions.com](https://seanbsolutions.com) |
+| GitHub | [sean-b-software](https://github.com/sean-b-software) |
 | Email | seanbsolutions01@gmail.com |
 | Location | Kampala, Uganda |
 | Parent Brand | Sean B Solutions |
 
 ---
 
-<p align="center">
-  <strong>SEAN B SOFTWARE</strong>
-</p>
+&lt;p align="center"&gt;
+  &lt;strong&gt;SEAN B SOFTWARE&lt;/strong&gt;
+&lt;/p&gt;
 
-<p align="center">
-  <em>Building a Better Future Today.</em>
-</p>
+&lt;p align="center"&gt;
+  &lt;em&gt;Building a Better Future Today.&lt;/em&gt;
+&lt;/p&gt;
 
-<p align="center">
+&lt;p align="center"&gt;
   A software development brand under Sean B Solutions.
-</p>
+&lt;/p&gt;
