@@ -3,7 +3,7 @@
        alt="Sean B Software"
        width="650">
 </p>
-# SEAN B SOFTWARE
+ SEAN B SOFTWARE
 
 ### BUILDING A BETTER FUTURE TODAY.
 
