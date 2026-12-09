@@ -1,7 +1,9 @@
 <p align="center">
-  <img src="images/sean-b-software-logo.webp"
-       alt="Sean B Software"
-       width="650">
+  <img
+    src="images/sean-b-software-logo.webp"
+    alt="Sean B Software"
+    width="280"
+  >
 </p>
  SEAN B SOFTWARE
 
