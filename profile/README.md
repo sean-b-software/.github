@@ -1,26 +1,27 @@
- &lt;p align="center"&gt;
-  &lt;img src="images/sean-b-software-banner.webp" alt="Sean B Software - Building a Better Future Today" width="100%" /&gt;
-&lt;/p&gt;
 
-&lt;p align="center"&gt;
-  &lt;img src="images/sean-b-software-logo.webp" alt="Sean B Software Logo" width="220" /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="images/sean-b-software-banner.webp" alt="Sean B Software - Building a Better Future Today" width="100%">
+</p>
 
-&lt;h1 align="center"&gt;SEAN B SOFTWARE&lt;/h1&gt;
+<p align="center">
+  <img src="images/sean-b-software-logo.webp" alt="Sean B Software Logo" width="220">
+</p>
 
-&lt;p align="center"&gt;
-  &lt;strong&gt;BUILDING A BETTER FUTURE TODAY.&lt;/strong&gt;
-&lt;/p&gt;
+<h1 align="center">SEAN B SOFTWARE</h1>
 
-&lt;p align="center"&gt;
+<p align="center">
+  <strong>BUILDING A BETTER FUTURE TODAY.</strong>
+</p>
+
+<p align="center">
   Software Development • Web Applications • E-commerce • Business Automation
-&lt;/p&gt;
+</p>
 
-&lt;p align="center"&gt;
-  &lt;a href="https://seanbsolutions.com"&gt;Website&lt;/a&gt; •
-  &lt;a href="https://github.com/sean-b-software"&gt;GitHub Organization&lt;/a&gt; •
-  &lt;a href="mailto:seanbsolutions01@gmail.com"&gt;Contact Us&lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://seanbsolutions.com">Website</a> •
+  <a href="https://github.com/sean-b-software">GitHub Organization</a> •
+  <a href="mailto:seanbsolutions01@gmail.com">Contact Us</a>
+</p>
 
 ---
 
@@ -47,8 +48,6 @@ Our focus is on building dependable, scalable and practical digital solutions th
 
 ## Technology Stack
 
-Our development ecosystem includes:
-
 - **Backend:** PHP, MySQL
 - **Frontend:** JavaScript, HTML5, CSS3
 - **APIs:** REST APIs and third-party integrations
@@ -64,8 +63,6 @@ To build dependable, accessible and innovative software that empowers businesses
 To become a trusted technology and software development brand delivering practical digital solutions that contribute to a smarter, more connected future.
 
 ## Our Projects
-
-Explore our software development initiatives and repositories:
 
 | Project | Description |
 |---|---|
@@ -88,22 +85,22 @@ Explore our repositories on [GitHub](https://github.com/sean-b-software).
 
 | Contact | Details |
 |---|---|
-| Website | [https://seanbsolutions.com](https://seanbsolutions.com) |
-| GitHub | [https://github.com/sean-b-software](https://github.com/sean-b-software) |
+| Website | [seanbsolutions.com](https://seanbsolutions.com) |
+| GitHub | [sean-b-software](https://github.com/sean-b-software) |
 | Email | seanbsolutions01@gmail.com |
 | Location | Kampala, Uganda |
 | Parent Brand | Sean B Solutions |
 
 ---
 
-&lt;p align="center"&gt;
-  &lt;strong&gt;SEAN B SOFTWARE&lt;/strong&gt;
-&lt;/p&gt;
+<p align="center">
+  <strong>SEAN B SOFTWARE</strong>
+</p>
 
-&lt;p align="center"&gt;
-  &lt;em&gt;Building a Better Future Today.&lt;/em&gt;
-&lt;/p&gt;
+<p align="center">
+  <em>Building a Better Future Today.</em>
+</p>
 
-&lt;p align="center"&gt;
+<p align="center">
   A software development brand under Sean B Solutions.
-&lt;/p&gt;
+</p>
