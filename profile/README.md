@@ -1,8 +1,17 @@
- <p align="center">
+
+<p align="center">
+  <img
+    src="images/sean-b-software-banner.webp"
+    alt="Sean B Software - Building a Better Future Today"
+    width="100%"
+  />
+</p>
+
+<p align="center">
   <img
     src="images/sean-b-software-logo.webp"
-    alt="Sean B Software"
-    width="280"
+    alt="Sean B Software Logo"
+    width="220"
   />
 </p>
 
