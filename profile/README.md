@@ -40,7 +40,7 @@ Our focus is on building dependable, scalable and practical digital solutions th
 | E-commerce Solutions | Online stores, digital marketplaces and shopping platforms |
 | Business Software | Management systems, invoicing and business automation |
 | Software Engineering | Custom applications and backend systems |
-| APIs & Integrations | REST APIs and third-party integrations |
+| APIs & Integrations | REST APIs and connected digital services |
 | Open Source | Community-driven software and developer tools |
 | Website Services | Website development, transfers, hosting and maintenance |
 | Software Maintenance | Updates, technical support and security improvements |
@@ -88,8 +88,8 @@ Explore our repositories on [GitHub](https://github.com/sean-b-software).
 
 | Contact | Details |
 |---|---|
-| Website | [seanbsolutions.com](https://seanbsolutions.com) |
-| GitHub | [sean-b-software](https://github.com/sean-b-software) |
+| Website | [https://seanbsolutions.com](https://seanbsolutions.com) |
+| GitHub | [https://github.com/sean-b-software](https://github.com/sean-b-software) |
 | Email | seanbsolutions01@gmail.com |
 | Location | Kampala, Uganda |
 | Parent Brand | Sean B Solutions |
